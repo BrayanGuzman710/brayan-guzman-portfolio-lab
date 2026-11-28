@@ -214,3 +214,56 @@ I spent around 5 hours with this project.
 
 ## Week 2 Enhance The Prototype
 
+
+## Table of Contents
+
+- [Project Overview](#project-overview)
+- [Design Improvements](#design-improvements)
+- [Design and Modeling](#design-and-modeling)
+- [Manufacturing](#manufacturing)
+- [Testing and Final Results](#testing-and-final-results)
+- [Lessons Learned](#lessons-learned)
+- [Design Files and Resources](#design-files-and-resources)
+
+
+## Project Overview
+
+For Part 2 of my final project, I decided to expand the functionality of the adjustable circuit board holder developed in Part 1. The original design was intended to hold circuit boards of different sizes while performing soldering and electronic maintenance.
+
+Although the original design provided an adjustable platform, I wanted to make the assembly more versatile by introducing interchangeable wire-holding attachments. These attachments allow two wires to be positioned in alignment for soldering without requiring the user to manually hold them.
+
+The goal was to improve the functionality of the original product without having to manufacture an entirely new assembly.
+
+<img width="4284" height="5712" alt="IMG_5851" src="https://github.com/user-attachments/assets/991a6e6d-ac60-4d36-9031-1a674f5a5d43" />
+<img width="4284" height="5712" alt="IMG_5853" src="https://github.com/user-attachments/assets/177d5e31-647a-456b-91b8-826e68579e23" />
+<img width="4284" height="5712" alt="IMG_5854" src="https://github.com/user-attachments/assets/8f8fee62-362b-4127-8a7b-2be7b15b7897" />
+<img width="4284" height="5712" alt="IMG_5855" src="https://github.com/user-attachments/assets/26eb05a1-7b86-4472-9140-d934e9f629cd" />
+<img width="4284" height="5712" alt="IMG_5856" src="https://github.com/user-attachments/assets/e0eb081e-3b4f-4d9b-b996-25dbe3869e7f" />
+<img width="4284" height="5712" alt="IMG_5857" src="https://github.com/user-attachments/assets/3f0a84ae-61e9-4144-931f-bb3d219f3db3" />
+
+## Design Improvements
+
+The main improvement for Part 2 was the development of interchangeable wire-holding clips. These clips were designed to fit onto the existing adjustable supports, maintaining compatibility with the original circuit board holder.
+
+The orientation of the clips was designed to hold wires horizontally so that two wires could be positioned together for soldering. Additional adjustability was incorporated into the design to accommodate different wire sizes.
+
+By reusing the original base and supports, I was able to reduce material usage while increasing the functionality of the product.
+
+| Feature | Part 1 | Part 2 |
+|---|---|---|
+| Base | 225 mm x 180 mm | Reused original base |
+| Supports | Adjustable supports | Reused adjustable supports |
+| Attachments | Circuit board jaws | Interchangeable wire clips and jaws |
+| Adjustability | Different circuit board sizes | Different board and wire sizes |
+| Functionality | Circuit board holding | Circuit board holding and wire soldering |
+
+
+## Design and Modeling
+
+The new wire-holding attachments were modeled using SolidWorks. The dimensions of the original SLA jaws were used as a reference to ensure that the new attachments would fit onto the existing supports.
+
+The wire-holding features were positioned horizontally to allow two wires to be aligned with each other. The design also incorporated features intended to accommodate different wire diameters.
+
+Throughout the modeling process, I considered dimensional tolerances, clearances, ease of assembly, and manufacturing limitations. Maintaining compatibility with the original supports was one of the most important design requirements.
+
+The final design allows the user to switch between the circuit board jaws and the wire-holding attachments without replacing the entire assembly.
