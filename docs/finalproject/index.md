@@ -15,7 +15,6 @@ Objective: Choose a problem that can be addressed with 3D printing/laser cutting
 - [Design and Modeling](#design-and-modeling)
 - [Manufacturing and Iteration](#manufacturing-and-iteration)
 - [Testing and Results](#testing-and-results)
-- [Reflection](#reflection)
 - [Video and Design Files](#video-and-design-files)
 - [Resources](#resources)
 
@@ -190,6 +189,14 @@ One of the challenges encountered during manufacturing was the initial FDM print
 
 The design iterations helped improve the functionality and manufacturability of the circuit board holder.
 
+## Lessons Learned
 
+Throughout this project, I learned the importance of considering manufacturing limitations during the initial design process. Factors such as dimensional tolerances, print orientation, material properties, and component clearances can significantly affect the functionality of a manufactured assembly.
+
+I also learned how FDM and SLA manufacturing processes can complement each other. FDM is beneficial for larger structural components, while SLA provides greater detail for smaller components.
+
+The Spiral Design Process allowed me to identify problems and make improvements throughout the project instead of relying entirely on the initial design.
+
+For Part 2, I would like to improve the versatility of the holder by developing additional interchangeable attachments that allow the fixture to perform more than one function.
 
 
