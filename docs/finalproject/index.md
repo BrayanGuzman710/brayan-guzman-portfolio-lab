@@ -197,6 +197,14 @@ I also learned how FDM and SLA manufacturing processes can complement each other
 
 The Spiral Design Process allowed me to identify problems and make improvements throughout the project instead of relying entirely on the initial design.
 
-For Part 2, I would like to improve the versatility of the holder by developing additional interchangeable attachments that allow the fixture to perform more than one function.
 
+## Resources
+
+- [Spiral Design Process - MIT](https://www.mit.edu/)
+  
+- [Prusa Knowledge Base](https://help.prusa3d.com/)
+  
+- [Formlabs Learning Resources](https://formlabs.com/blog/)
+  
+- SolidWorks
 
