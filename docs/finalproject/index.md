@@ -135,7 +135,13 @@ The support feet span both base slots. Each support has two mounting holes so bo
 
 I selected FDM for the base and supports and SLA for the removable jaws. This divides the structure and interchangeable gripping features between two manufacturing technologies.
 
-The jaw pocket includes a starting clearance of 0.2 mm per side around the nominal upright. This clearance must be checked using printed parts. 
+The jaw pocket includes a starting clearance of 0.2 mm per side around the nominal upright. This clearance must be checked using printed parts.
+
+PETG was selected for the FDM components because of its durability, toughness, and resistance to deformation. These properties are beneficial for the base and supports because they provide structural stability to the assembly.
+
+SLA resin was selected for the removable jaws because of its dimensional accuracy and smooth surface finish. These characteristics are important for smaller features that interact directly with the circuit board.
+
+Combining both manufacturing processes allowed me to take advantage of the strengths of each technology while creating a functional assembly.
 
 ## Manufacturing 
 
@@ -153,6 +159,36 @@ The base was positioned flat on the print bed. The intended support orientation 
 <video controls playsinline preload="metadata" style="width:100%; max-width:700px;">
   <source src="IMG_5810_GitHub.mp4" type="video/mp4">
 </video>
+
+# Testing and Results
+
+### FDM Components
+
+After manufacturing, the FDM components were inspected for dimensional accuracy, surface quality, and printing defects. Particular attention was given to the grooves and mounting features because these areas affect the movement and fit of the adjustable supports.
+
+### SLA Components
+
+The SLA components required additional post-processing to remove excess resin and prepare the parts for assembly. The jaw mounting features were inspected to determine whether they could properly interface with the FDM supports.
+
+### Assembly
+
+The components were brought together to evaluate the alignment, clearances, and functionality of the circuit board holder.
+
+## Design Iterations
+
+The circuit board holder underwent several design modifications throughout the development process. These changes followed the Spiral Design Process, allowing the design to be continuously evaluated and improved.
+
+| Design Feature | Modification | Reason |
+|---|---|---|
+| Base | Increased to 225 mm x 180 mm | Provide additional working space |
+| Support orientation | Changed to vertical alignment | Accommodate different circuit board sizes |
+| Groove depth | Reduced from 5 mm to 3 mm | Improve the support interface |
+| Removable jaws | Added separate SLA components | Improve versatility and dimensional accuracy |
+
+
+One of the challenges encountered during manufacturing was the initial FDM printing orientation, which resulted in material accumulation and poor print quality. This demonstrated the importance of evaluating build orientation before manufacturing a component.
+
+The design iterations helped improve the functionality and manufacturability of the circuit board holder.
 
 
 
