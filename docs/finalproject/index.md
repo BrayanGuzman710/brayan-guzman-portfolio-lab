@@ -197,6 +197,8 @@ I also learned how FDM and SLA manufacturing processes can complement each other
 
 The Spiral Design Process allowed me to identify problems and make improvements throughout the project instead of relying entirely on the initial design.
 
+I spent around 5 hours with this project.
+
 
 ## Resources
 
@@ -207,4 +209,8 @@ The Spiral Design Process allowed me to identify problems and make improvements 
 - [Formlabs Learning Resources](https://formlabs.com/blog/)
   
 - SolidWorks
+
+
+
+## Week 2 Enhance The Prototype
 
