@@ -242,6 +242,8 @@ I spent around 5 hours with this project.
 
 ## Week 2 Enhance The Prototype
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/be4bebed-1aba-43b6-bdad-116208bcacfb" />
+
 
 ## Table of Contents
 
