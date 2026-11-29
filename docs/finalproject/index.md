@@ -5,6 +5,21 @@ Goal: Select a real-world problem that you, a friend, or a family member persona
 
 Objective: Choose a problem that can be addressed with 3D printing/laser cutting and develop an initial design concept.
 
+Week 1 and 2 Solidworks Files: 
+
+- [Download Circuit Holder Base](Circuit%20Holder%20Base.SLDPRT)
+  
+- [Download Circuit Board Support](Circuit%20Board%20Support.SLDPRT)
+  
+- [Download Circuit Board Jaw](Circuit%20Board%20Jaw.SLDPRT)
+  
+- [Download SolidWorks Assembly](Assem1.SLDASM)
+  
+- [Download Wire Clamp Jig](Wire%20Clamp%20JIG.SLDPRT)
+  
+- [Download Wire Clamp Top](Wire%20Clamp%20Top.SLDPRT)
+
+
 
 # Final Project: Adjustable Circuit-Board Holder
 
@@ -344,6 +359,9 @@ The improved design combines the functionality of a circuit board holder and a w
 
 The final presentation summarizes the original problem, design development, manufacturing processes, design improvements, and functionality of the final prototype.
 
+<video width="100%" controls playsinline>
+  <source src="IMG_5892_github.mp4" type="video/mp4">
+</video>
 
 ## Lessons Learned
 
