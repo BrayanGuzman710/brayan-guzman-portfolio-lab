@@ -280,3 +280,65 @@ The wire-holding features were positioned horizontally to allow two wires to be 
 Throughout the modeling process, I considered dimensional tolerances, clearances, ease of assembly, and manufacturing limitations. Maintaining compatibility with the original supports was one of the most important design requirements.
 
 The final design allows the user to switch between the circuit board jaws and the wire-holding attachments without replacing the entire assembly.
+<img width="341" height="592" alt="image" src="https://github.com/user-attachments/assets/3bd0270b-7388-49c3-bdc9-9ee3533779a9" />
+<img width="371" height="756" alt="image" src="https://github.com/user-attachments/assets/74a3ecac-0f68-432c-a5c8-409d8e1fb066" />
+<img width="357" height="740" alt="image" src="https://github.com/user-attachments/assets/ff9c1d8e-77b8-41c4-aa52-43ead914aece" />
+<img width="775" height="417" alt="image" src="https://github.com/user-attachments/assets/fa285435-f646-47d0-b226-5213abff85e7" />
+<img width="467" height="726" alt="image" src="https://github.com/user-attachments/assets/e5bd8b8e-dd5f-42f7-ace6-af7e04b6c58f" />
+<img width="995" height="277" alt="image" src="https://github.com/user-attachments/assets/17ed2d4e-f847-4fd6-919c-66822a44fc21" />
+<img width="532" height="766" alt="image" src="https://github.com/user-attachments/assets/2fe49867-d7ca-47d7-a7a1-3c0a6b6e48af" />
+<img width="908" height="297" alt="image" src="https://github.com/user-attachments/assets/aca9ffd9-c194-4975-a035-287c38451500" />
+
+
+<img width="4284" height="5712" alt="IMG_5884" src="https://github.com/user-attachments/assets/1ecf2c25-a423-48e3-bf17-94863390ded0" />
+<img width="4284" height="5712" alt="IMG_5883" src="https://github.com/user-attachments/assets/8d5da410-d539-47a2-8eca-bdd4b45b94b8" />
+<img width="4284" height="5712" alt="IMG_5882" src="https://github.com/user-attachments/assets/e80ea0ab-f582-4295-b8d8-e6cac1b4dc67" />
+<img width="4284" height="5712" alt="IMG_5881" src="https://github.com/user-attachments/assets/6c30c13e-bc32-49b7-b674-84fc4fe0c869" />
+
+
+## Manufacturing
+
+<img width="4284" height="5712" alt="IMG_5887" src="https://github.com/user-attachments/assets/089626f2-a0ef-4f4c-a78c-0099e618d722" />
+<img width="4284" height="5712" alt="IMG_5885" src="https://github.com/user-attachments/assets/e12ff718-528f-4e00-9ec5-953d3da66c75" />
+
+
+### Preprocessing
+
+The wire-holding attachments were designed with additive manufacturing limitations in mind. Factors such as build orientation, dimensional accuracy, support requirements, and surface quality were considered when preparing the components for manufacturing.
+
+Since the attachments needed to fit onto the existing supports, maintaining dimensional accuracy was particularly important.
+
+<img width="1550" height="830" alt="Screenshot 2026-11-27 144433" src="https://github.com/user-attachments/assets/eedcc0a0-a654-4907-9751-c748c7847512" />
+
+
+## Testing and Final Results
+
+The purpose of testing was to determine whether the new wire-holding attachments met the intended design requirements. The primary areas of evaluation included compatibility, wire retention, alignment, adjustability, and stability.
+
+| Test | Result |
+|---|---|
+| Attachment Fit | Clips fit onto existing supports |
+| Wire Retention | Wires remain securely positioned |
+| Wire Alignment | Two wires can be aligned for soldering |
+| Adjustability | Different wire sizes can be accommodated |
+| Stability | Assembly remains stable during use |
+| Interchangeability | Attachments can be easily replaced |
+
+<img width="3024" height="4032" alt="IMG_5889" src="https://github.com/user-attachments/assets/8b98c2e8-6d54-4da2-9d11-74e6d62fa673" />
+<img width="3024" height="4032" alt="IMG_5888" src="https://github.com/user-attachments/assets/71f0f0fe-1fe6-4570-b2f7-1b3218803941" />
+
+
+### Final Product
+
+The improved design combines the functionality of a circuit board holder and a wire-holding fixture into one modular assembly. The interchangeable attachments are intended to allow the user to perform different electronic maintenance and soldering tasks without requiring separate fixtures.
+
+## Lessons Learned
+
+Throughout Part 2 of this project, I learned the importance of designing products with modularity and future improvements in mind. By utilizing the original base and adjustable supports, I was able to expand the functionality of the product without completely redesigning the assembly.
+
+I also learned that dimensional tolerances and clearances are important when designing interchangeable components. Even small dimensional differences can affect the fit and functionality of an assembly.
+
+The Spiral Design Process allowed me to build upon my original design and introduce additional features that addressed new applications. This project helped me improve my SolidWorks modeling skills and my understanding of design for additive manufacturing.
+
+I spent 5 hours on this assignment. 
+
