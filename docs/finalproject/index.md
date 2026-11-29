@@ -373,3 +373,12 @@ The Spiral Design Process allowed me to build upon my original design and introd
 
 I spent 5 hours on this assignment. 
 
+### Resources
+
+- [Spiral Design Process - MIT](https://www.mit.edu/)
+  
+- [Prusa Knowledge Base](https://help.prusa3d.com/)
+  
+- [Formlabs Learning Resources](https://formlabs.com/blog/)
+  
+- SolidWorks
