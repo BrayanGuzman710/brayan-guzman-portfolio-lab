@@ -328,9 +328,22 @@ The purpose of testing was to determine whether the new wire-holding attachments
 <img width="3024" height="4032" alt="IMG_5888" src="https://github.com/user-attachments/assets/71f0f0fe-1fe6-4570-b2f7-1b3218803941" />
 
 
+### Assembly Instructions
+
+1. Place the FDM base on a flat working surface.
+2. Install the adjustable supports into the base grooves.
+3. Select either the circuit board jaws or the wire-holding attachments.
+4. Install the selected attachments onto the supports.
+5. Adjust the support positions according to the size of the circuit board or wires.
+
 ### Final Product
 
 The improved design combines the functionality of a circuit board holder and a wire-holding fixture into one modular assembly. The interchangeable attachments are intended to allow the user to perform different electronic maintenance and soldering tasks without requiring separate fixtures.
+
+### Final Presentation
+
+The final presentation summarizes the original problem, design development, manufacturing processes, design improvements, and functionality of the final prototype.
+
 
 ## Lessons Learned
 
