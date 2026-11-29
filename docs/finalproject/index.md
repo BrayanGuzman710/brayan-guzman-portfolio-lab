@@ -297,6 +297,9 @@ The wire-holding features were positioned horizontally to allow two wires to be 
 Throughout the modeling process, I considered dimensional tolerances, clearances, ease of assembly, and manufacturing limitations. Maintaining compatibility with the original supports was one of the most important design requirements.
 
 The final design allows the user to switch between the circuit board jaws and the wire-holding attachments without replacing the entire assembly.
+
+The wire clamp incorporates a parametrically controlled groove using SolidWorks global variables and equations. Changing the groove width automatically adjusts its depth, allowing the design to accommodate different wire sizes without remodeling the component.
+
 <img width="1101" height="563" alt="Screenshot 2026-11-29 174952" src="https://github.com/user-attachments/assets/dc35d49a-4b04-40cc-9c42-1e7378dfe119" />
 <img width="941" height="303" alt="Screenshot 2026-11-29 174718" src="https://github.com/user-attachments/assets/0cb11c6d-669a-4eee-b074-ea7217cb5da9" />
 <img width="1502" height="862" alt="Screenshot 2026-11-29 174820" src="https://github.com/user-attachments/assets/d5bbbdf6-df3f-40bb-9b9f-3d43102e1b48" />
