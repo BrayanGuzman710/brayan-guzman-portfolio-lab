@@ -18,6 +18,12 @@ Objective: Choose a problem that can be addressed with 3D printing/laser cutting
 - [Video and Design Files](#video-and-design-files)
 - [Resources](#resources)
 
+
+<video controls playsinline preload="metadata" style="width:100%; max-width:700px;">
+  <source src="IMG_5810_GitHub.mp4" type="video/mp4">
+</video>
+
+
 ## Problem and Selection
 
 ### Problems Considered
@@ -155,21 +161,28 @@ The base was positioned flat on the print bed. The intended support orientation 
 <img width="934" height="716" alt="image" src="https://github.com/user-attachments/assets/0fe38568-9e28-48f2-8564-2d75c7df6f7d" />
 <img width="1911" height="966" alt="Screenshot 2026-11-17 125414" src="https://github.com/user-attachments/assets/90f3e87d-28d4-4ef5-8ad7-9c24deb130ad" />
 
-<video controls playsinline preload="metadata" style="width:100%; max-width:700px;">
-  <source src="IMG_5810_GitHub.mp4" type="video/mp4">
-</video>
 
 # Testing and Results
 
 ### FDM Components
+<img width="3024" height="4032" alt="IMG_5877" src="https://github.com/user-attachments/assets/583628b9-2004-480d-b30f-ca50b725f891" />
+<img width="3024" height="4032" alt="IMG_5876" src="https://github.com/user-attachments/assets/53e9a98e-dc66-4536-80b0-897b315cbbcd" />
+<img width="3024" height="4032" alt="IMG_5875" src="https://github.com/user-attachments/assets/b57e8aa9-79b4-4e83-9ea9-cfb591e94521" />
 
 After manufacturing, the FDM components were inspected for dimensional accuracy, surface quality, and printing defects. Particular attention was given to the grooves and mounting features because these areas affect the movement and fit of the adjustable supports.
 
 ### SLA Components
 
+<img width="3024" height="4032" alt="IMG_5879" src="https://github.com/user-attachments/assets/32b358fe-d48e-4915-9120-bc50ff7e43e2" />
+<img width="3024" height="4032" alt="IMG_5878" src="https://github.com/user-attachments/assets/0d596a85-a964-46b3-99b3-763a76c86abb" />
+<img width="4284" height="5712" alt="IMG_5797" src="https://github.com/user-attachments/assets/319eed00-ab81-4db1-8aa1-9854530b9d7a" />
+
 The SLA components required additional post-processing to remove excess resin and prepare the parts for assembly. The jaw mounting features were inspected to determine whether they could properly interface with the FDM supports.
 
 ### Assembly
+
+<img width="3024" height="4032" alt="IMG_5880" src="https://github.com/user-attachments/assets/bcb95428-476e-48fa-a5db-d381e92a6584" />
+
 
 The components were brought together to evaluate the alignment, clearances, and functionality of the circuit board holder.
 
